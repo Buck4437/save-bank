@@ -23,22 +23,28 @@ If you wish to contribute to the code, you can fork the repository and work on t
 
 ## Acknowledgements
 Coders:
--   Scarlet
+
+- Scarlet
 
 Major save donors:
--   Hira (Infinity saves)
--   Lars (Dilation saves)
--   GSUI5051 (Reality / Celestial saves)
--   Alex9127 (Reality saves)
+
+- Hira (Infinity saves)
+- Lars (Dilation saves)
+- GSUI5051 (Reality / Celestial saves)
+- Alex9127 (Reality saves)
 
 Save donors:
--   AlVolrs
--   Autissima
--   Enlightenment0172
--   L5racer
--   MegaminX
--   MetroidLover97
--   SpicyCrusader
+
+- AlVolrs
+- Autissima
+- Enlightenment0172
+- L5racer
+- MegaminX
+- MetroidLover97
+- SpicyCrusader
+- VaiKung
 
 Special thanks:
--   Earth, for creating the save archive
+
+- Hevipelle, for the original game
+- Earth, for creating the save archive
