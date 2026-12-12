@@ -36,6 +36,8 @@ Save donors:
 -   MegaminX
 -   MetroidLover97
 -   SpicyCrusader
+-   VaiKung
 
 Special thanks:
+-   Hevipelle, for the original game
 -   Earth, for creating the save archive
